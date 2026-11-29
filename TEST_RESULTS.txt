@@ -1,0 +1,39 @@
+v1.0.0 offline tests; mocked HTTP and, for MaiBot, mocked SDK. No live site or QQ requests.
+Core query.py, aliases.json, aliases_source.csv and seed/teams_seed.json verified byte-identical to supplied ZIP.
+
+test_backoff_persisted (test_network_policy.NetworkPolicy.test_backoff_persisted) ... ok
+test_default_concurrency_restart (test_network_policy.NetworkPolicy.test_default_concurrency_restart) ... ok
+test_http_status_and_conditional (test_network_policy.NetworkPolicy.test_http_status_and_conditional) ... Executing <Task finished name='Task-20' coro=<NetworkPolicy.test_http_status_and_conditional() done, defined at /mnt/data/release_work/mai/maibot_plugin_mhydps_dps/tests/test_network_policy.py:54> result=None created at /usr/lib/python3.13/asyncio/runners.py:100> took 0.196 seconds
+ok
+test_retry_after (test_network_policy.NetworkPolicy.test_retry_after) ... ok
+test_whitelist (test_network_policy.NetworkPolicy.test_whitelist) ... ok
+test_disabled_forward_no_spam (test_port_adapter.Adapter.test_disabled_forward_no_spam) ... mhydps 未尝试合并转发：platform=qq，forward_results=False
+ok
+test_forward_exception_no_spam (test_port_adapter.Adapter.test_forward_exception_no_spam) ... mhydps 合并转发失败，已阻止长文本刷屏：adapter error
+ok
+test_forward_false_fallback (test_port_adapter.Adapter.test_forward_false_fallback) ... mhydps 合并转发失败，已阻止长文本刷屏：send.forward 返回失败
+ok
+test_help_forward (test_port_adapter.Adapter.test_help_forward) ... ok
+test_large_forward_single_card_preserves_all_blocks (test_port_adapter.Adapter.test_large_forward_single_card_preserves_all_blocks) ... ok
+test_manual_sync_and_throttle (test_port_adapter.Adapter.test_manual_sync_and_throttle) ... ok
+test_missing_platform_and_legacy_identity (test_port_adapter.Adapter.test_missing_platform_and_legacy_identity) ... ok
+test_packaged_config_matches_model (test_port_adapter.Adapter.test_packaged_config_matches_model) ... ok
+test_queries_never_sync_even_when_due (test_port_adapter.Adapter.test_queries_never_sync_even_when_due) ... ok
+test_query_and_detail_isolation (test_port_adapter.Adapter.test_query_and_detail_isolation) ... ok
+test_reload_and_cancel (test_port_adapter.Adapter.test_reload_and_cancel) ... Executing <Task finished name='Task-92' coro=<Adapter.asyncSetUp() done, defined at /mnt/data/release_work/mai/maibot_plugin_mhydps_dps/tests/test_port_adapter.py:43> result=None created at /usr/lib/python3.13/asyncio/runners.py:100> took 0.102 seconds
+ok
+test_status_and_errors (test_port_adapter.Adapter.test_status_and_errors) ... ok
+test_tool_no_send_and_unknown_identity (test_port_adapter.Adapter.test_tool_no_send_and_unknown_identity) ... ok
+test_top_level_identity_and_exact_node_shape (test_port_adapter.Adapter.test_top_level_identity_and_exact_node_shape) ... ok
+test_fallback_and_sync (test_seed_integrity.Cache.test_fallback_and_sync) ... ok
+test_aliases (test_seed_integrity.Queries.test_aliases) ... ok
+test_budget (test_seed_integrity.Queries.test_budget) ... ok
+test_character (test_seed_integrity.Queries.test_character) ... ok
+test_errors (test_seed_integrity.Queries.test_errors) ... ok
+test_page (test_seed_integrity.Queries.test_page) ... ok
+test_ranks (test_seed_integrity.Queries.test_ranks) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.159s
+
+OK

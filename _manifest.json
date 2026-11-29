@@ -1,0 +1,40 @@
+{
+  "manifest_version": 2,
+  "id": "local.mhydps-dps",
+  "version": "1.0.0",
+  "name": "原神 DPS 榜单查询",
+  "description": "支持原神队伍DPS排名、金数筛选、角色命座查询及AI自主分析。默认每3小时同步，本地缓存查询，支持QQ合并转发。特别鸣谢：木村拓冶。",
+  "author": {
+    "name": "gsxiaoxiao",
+    "url": "https://github.com/gsxiaoxiao"
+  },
+  "license": "LicenseRef-Undeclared",
+  "urls": {
+    "repository": "https://github.com/gsxiaoxiao/maibot_plugin_mhydps_dps"
+  },
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.22.0",
+    "max_version": "2.23.99"
+  },
+  "dependencies": [
+    {
+      "type": "python_package",
+      "name": "aiohttp",
+      "version_spec": ">=3.9.0,<4"
+    }
+  ],
+  "changelog": "CHANGELOG.md",
+  "plugin_type": "tool",
+  "capabilities": [
+    "send.text",
+    "send.forward",
+    "config.get"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN"
+  }
+}

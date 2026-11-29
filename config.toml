@@ -1,0 +1,8 @@
+[plugin]
+config_version = "2.0.0"
+enabled = true
+api_url = "https://www.mhydps.cn/api/teams"
+refresh_interval_minutes = 180
+request_timeout_seconds = 25
+forward_results = true
+admin_qq = []
