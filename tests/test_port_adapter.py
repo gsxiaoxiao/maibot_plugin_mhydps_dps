@@ -153,7 +153,7 @@ class Adapter(unittest.IsolatedAsyncioTestCase):
         self.assertTrue(current.done())
 
     async def test_packaged_config_matches_model(self):
-        config_path = Path(self.module.__file__).with_name("config.toml")
+        config_path = Path(self.module.__file__).with_name("config.example.toml")
         with config_path.open("rb") as f:
             raw = tomllib.load(f)
         self.assertEqual(raw, self.module.DPSConfig().model_dump())
